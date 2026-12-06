@@ -2,7 +2,6 @@ import { z } from 'zod'
 import { getRunner, type Provider } from '@/lib/agent'
 import type { AgentEvent } from '@/lib/agent/types'
 
-export const runtime = 'nodejs' // the SDKs need Node.js APIs
 export const maxDuration = 30 // seconds; must fit your hosting plan
 
 const Body = z.object({
